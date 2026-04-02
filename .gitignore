@@ -1,0 +1,9 @@
+node_modules/
+.venv/
+data/
+.env
+__pycache__/
+*.pyc
+dist/
+.vite/
+backend/plugins.json
